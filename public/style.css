@@ -1048,3 +1048,21 @@ input[type="checkbox"] {
   text-decoration: none;
 }
 .key-finder-link:hover { background: var(--primary-dark); }
+
+/* Saved song cards: compact Load + Delete side by side, no horizontal overflow */
+.song-card { min-width: 0; overflow: hidden; }
+.song-card-actions {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 0.5rem;
+  grid-template-columns: none;
+  margin-top: 0.4rem;
+}
+.song-card-actions .small-btn {
+  flex: 0 0 auto;
+  width: auto;
+  min-width: 4.5rem;
+  padding: 0.4rem 0.9rem;
+}
