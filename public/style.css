@@ -1066,3 +1066,7 @@ input[type="checkbox"] {
   min-width: 4.5rem;
   padding: 0.4rem 0.9rem;
 }
+
+/* Lyrics panel has 3 rows (head, add-section, lyrics). Let the lyrics box take the extra space. */
+.lyrics-panel { grid-template-rows: auto auto minmax(0, 1fr); }
+.add-section-row { margin: 0; }
