@@ -672,7 +672,15 @@ sideTabs.forEach((tab, index) => {
 
 collapsePanelBtn.addEventListener("click", collapsePanel);
 closeToolResultsBtn.addEventListener("click", hideToolResults);
-openLibraryBtn.addEventListener("click", () => openPanel("library", true));
+openLibraryBtn.addEventListener("click", () => {
+  openPanel("library");
+  const libraryPanel = sidePanels.library;
+  // Wait a frame so the panel is visible before focusing it.
+  requestAnimationFrame(() => {
+    libraryPanel.focus({ preventScroll: true });
+    libraryPanel.scrollIntoView({ block: "nearest", behavior: "smooth" });
+  });
+});
 
 if (sectionsToggle && editorMainGrid) {
   sectionsToggle.addEventListener("click", toggleSectionsPanel);
