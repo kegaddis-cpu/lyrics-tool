@@ -254,7 +254,7 @@ input[type="checkbox"] {
 .editor-main-grid {
   min-height: 0;
   display: grid;
-  grid-template-columns: minmax(17rem, 23rem) minmax(0, 1fr);
+  grid-template-columns: minmax(8.5rem, 11.5rem) minmax(0, 1fr);
   gap: var(--gap);
   transition: grid-template-columns 180ms ease;
 }
@@ -627,7 +627,7 @@ input[type="checkbox"] {
 .editor-main-grid {
   min-height: 0;
   display: grid;
-  grid-template-columns: minmax(17rem, 23rem) minmax(0, 1fr);
+  grid-template-columns: minmax(8.5rem, 11.5rem) minmax(0, 1fr);
   gap: var(--gap);
   transition: grid-template-columns 180ms ease;
 }
@@ -923,12 +923,14 @@ input[type="checkbox"] {
 /* ===== Sections as draggable labels ===== */
 .sections-list {
   display: flex;
-  flex-wrap: wrap;
+  flex-direction: column;
+  align-items: stretch;
   gap: 0.4rem;
 }
 
 .section-chip {
-  display: inline-flex;
+  display: flex;
+  width: 100%;
   align-items: center;
   border: 1px solid var(--line-strong);
   border-radius: 999px;
@@ -962,6 +964,9 @@ input[type="checkbox"] {
 }
 
 .section-chip-label {
+  flex: 1 1 auto;
+  min-width: 0;
+  text-align: left;
   min-height: 2.4rem;
   padding: 0 0.85rem 0 0.35rem;
   border: 0;
